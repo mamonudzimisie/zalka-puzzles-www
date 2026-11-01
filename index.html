@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zalka Books · Puzzles</title>
+  <meta name="robots" content="noindex">
+  <link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/"><link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/"><link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/">
+  <link rel="icon" href="/assets/img/favicon.svg?v=74e427a1" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css?v=34b83566">
+  <script>
+    // Na Netlify przekierowanie robi serwer (netlify.toml); to jest zapas na
+    // podgląd lokalny i inne serwery.
+    (function () {
+      var l = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      location.replace('/' + (['pl', 'de'].indexOf(l) >= 0 ? l : 'en') + '/');
+    })();
+  </script>
+</head>
+<body class="plain-page">
+  <main class="container plain">
+    <h1>Zalka Books · Puzzles</h1>
+    <ul class="lang-choice"><li><a href="/pl/" hreflang="pl" lang="pl">Polski <span>— Zalka Books · Łamigłówki</span></a></li><li><a href="/en/" hreflang="en" lang="en">English <span>— Zalka Books · Puzzles</span></a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch <span>— Zalka Books · Rätsel</span></a></li></ul>
+  </main>
+</body>
+</html>
