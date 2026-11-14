@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://puzzles.zalkabooks.com/pl/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/pl/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/en/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/en/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/de/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/de/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/pl/duzy-druk/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/pl/duzy-druk/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/duzy-druk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/large-print/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/grossdruck/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/en/large-print/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/en/large-print/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/duzy-druk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/large-print/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/grossdruck/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/de/grossdruck/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/de/grossdruck/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/duzy-druk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/large-print/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://puzzles.zalkabooks.com/de/grossdruck/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/pl/sudoku/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/pl/sudoku/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/sudoku/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/sudoku/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/en/sudoku/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/en/sudoku/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/sudoku/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/sudoku/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/pl/killer-sudoku/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/pl/killer-sudoku/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/killer-sudoku/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/killer-sudoku/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/en/killer-sudoku/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/en/killer-sudoku/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://puzzles.zalkabooks.com/pl/killer-sudoku/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/killer-sudoku/"/>
   </url>
-  <url><loc>https://puzzles.zalkabooks.com/en/kakuro/</loc><lastmod>2026-11-04</lastmod>
+  <url><loc>https://puzzles.zalkabooks.com/en/kakuro/</loc><lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://puzzles.zalkabooks.com/en/kakuro/"/>
   </url>
 </urlset>
